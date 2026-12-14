@@ -2,6 +2,8 @@
 
 Small Python library with the company-valuation methods from a postgraduate course on business analysis and valuation, which I first built as an Excel formula sheet with worked cases: dividend discount model, CAPM and betas, WACC, FCFF and FCFE, multiples, EVA/MVA and sum-of-the-parts.
 
+> **What this shows:** The full valuation toolbox (DDM, CAPM, WACC, DCF, EVA, multiples, sum of the parts) in small tested modules, matching the spreadsheet cases they came from to eight digits.
+
 ![Equity value by method](docs/methods.png)
 
 The company and every number in this repository are **fictional** (Northwind Packaging). The chart is an illustration: the methods give different values because each one rests on different assumptions, which is the reason to compare them.
