@@ -1,4 +1,4 @@
-# Equity valuation toolkit (Python)
+<img src="assets/banner.png" alt="Equity Valuation Toolkit" width="100%">
 
 Small Python library with the company-valuation methods from a postgraduate course on business analysis and valuation, which I first built as an Excel formula sheet with worked cases: dividend discount model, CAPM and betas, WACC, FCFF and FCFE, multiples, EVA/MVA and sum-of-the-parts.
 
